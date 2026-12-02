@@ -2,11 +2,11 @@
 
 > Aplicação de RAG (Retrieval-Augmented Generation) em Python, com busca semântica e geração de respostas a partir de uma base de conhecimento própria.
 
-![Python](https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&logoColor=white)
-![HuggingFace](https://img.shields.io/badge/HuggingFace-Transformers-FFD21E?logo=huggingface&logoColor=black)
-![Sentence-Transformers](https://img.shields.io/badge/Sentence--Transformers-Embeddings-blue)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white)
-![Google Colab](https://img.shields.io/badge/Google_Colab-F9AB00?logo=googlecolab&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![Sentence-Transformers](https://img.shields.io/badge/Sentence--Transformers-2D6CDF?style=for-the-badge)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![Google Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)
 
 Você faz uma pergunta, o sistema busca os trechos mais relevantes numa base de conhecimento (embeddings + similaridade de cosseno) e entrega esses trechos a um LLM pequeno como contexto, para que ele responda apenas com base nos documentos, sem precisar re-treinar o modelo.
 
