@@ -1,0 +1,536 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<<
+/Producer (pypdf)
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Count 3
+/Kids [ 5 0 R 11 0 R 13 0 R ]
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+4 0 obj
+<<
+/Length 3152
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+.105882 .141176 .215686 rg
+n 0 450 960 90 re f*
+1 .823529 .117647 rg
+n 0 446 960 4 re f*
+1 1 1 rg
+BT /F2 30 Tf 36 TL ET
+BT 1 0 0 1 40 482 Tm (O problema: LLMs n\343o conhecem os seus dados) Tj T* ET
+.356863 .396078 .466667 rg
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 40 18 Tm (Atividade de Laborat\363rio #10 - HuggingFace | RAG | Autores: Nattan Lopes Antoniacci, Lucas Aguiar da Silva, Felipe Castillo) Tj T* ET
+BT 1 0 0 1 904.71 18 Tm (1/3) Tj T* ET
+.952941 .960784 .976471 rg
+n
+48 270 m
+312 270 l
+316.4224 270 320 273.5776 320 278 c
+320 402 l
+320 406.4224 316.4224 410 312 410 c
+48 410 l
+43.5776 410 40 406.4224 40 402 c
+40 278 l
+40 273.5776 43.5776 270 48 270 c
+h
+f*
+.752941 .223529 .168627 rg
+n 40 270 6 140 re f*
+BT /F2 16 Tf 19.2 TL ET
+.752941 .223529 .168627 rg
+BT 1 0 0 1 60 382 Tm (Conhecimento congelado) Tj T* ET
+.121569 .141176 .188235 rg
+BT /F1 13 Tf 15.6 TL ET
+BT 1 0 0 1 60 358 Tm (O modelo s\363 sabe o que viu no treino.) Tj T* ET
+BT 1 0 0 1 60 341.1 Tm (Informa\347\365es novas ou internas ficam de) Tj T* ET
+BT 1 0 0 1 60 324.2 Tm (fora.) Tj T* ET
+.952941 .960784 .976471 rg
+n
+348 270 m
+612 270 l
+616.4224 270 620 273.5776 620 278 c
+620 402 l
+620 406.4224 616.4224 410 612 410 c
+348 410 l
+343.5776 410 340 406.4224 340 402 c
+340 278 l
+340 273.5776 343.5776 270 348 270 c
+h
+f*
+.752941 .223529 .168627 rg
+n 340 270 6 140 re f*
+BT /F2 16 Tf 19.2 TL ET
+.752941 .223529 .168627 rg
+BT 1 0 0 1 360 382 Tm (Alucina\347\365es) Tj T* ET
+.121569 .141176 .188235 rg
+BT /F1 13 Tf 15.6 TL ET
+BT 1 0 0 1 360 358 Tm (Sem a informa\347\343o, o modelo tende a) Tj T* ET
+BT 1 0 0 1 360 341.1 Tm (inventar uma resposta que parece) Tj T* ET
+BT 1 0 0 1 360 324.2 Tm (convincente.) Tj T* ET
+.952941 .960784 .976471 rg
+n
+648 270 m
+912 270 l
+916.4224 270 920 273.5776 920 278 c
+920 402 l
+920 406.4224 916.4224 410 912 410 c
+648 410 l
+643.5776 410 640 406.4224 640 402 c
+640 278 l
+640 273.5776 643.5776 270 648 270 c
+h
+f*
+.752941 .223529 .168627 rg
+n 640 270 6 140 re f*
+BT /F2 16 Tf 19.2 TL ET
+.752941 .223529 .168627 rg
+BT 1 0 0 1 660 382 Tm (Dados privados) Tj T* ET
+.121569 .141176 .188235 rg
+BT /F1 13 Tf 15.6 TL ET
+BT 1 0 0 1 660 358 Tm (Manuais, pol\355ticas e documentos internos) Tj T* ET
+BT 1 0 0 1 660 341.1 Tm (n\343o podem ser usados para treinar um) Tj T* ET
+BT 1 0 0 1 660 324.2 Tm (modelo p\372blico.) Tj T* ET
+.105882 .141176 .215686 rg
+n
+50 60 m
+910 60 l
+915.528 60 920 64.472 920 70 c
+920 230 l
+920 235.528 915.528 240 910 240 c
+50 240 l
+44.472 240 40 235.528 40 230 c
+40 70 l
+40 64.472 44.472 60 50 60 c
+h
+f*
+1 .823529 .117647 rg
+BT /F2 14 Tf 16.8 TL ET
+BT 1 0 0 1 64 212 Tm (EXEMPLO DO PROJETO) Tj T* ET
+1 1 1 rg
+BT /F2 18 Tf 21.6 TL ET
+BT 1 0 0 1 64 182 Tm (Pergunta: "O que significa LLM?") Tj T* ET
+1 1 1 rg
+BT /F1 15 Tf 18 TL ET
+BT 1 0 0 1 64 148 Tm (Um LLM pequeno, sem apoio de documentos, pode responder errado com toda a confian\347a \(por exemplo, inventando o) Tj T* ET
+BT 1 0 0 1 64 128.5 Tm (significado da sigla\).) Tj T* ET
+1 .823529 .117647 rg
+BT /F2 15 Tf 18 TL ET
+BT 1 0 0 1 64 98 Tm (Como fazer o modelo responder com base em documentos que ele nunca viu, sem re-treinar?) Tj T* ET
+ 
+
+endstream
+endobj
+5 0 obj
+<<
+/Contents 4 0 R
+/MediaBox [ 0 0 960 540 ]
+/Resources <<
+/Font 6 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+6 0 obj
+<<
+/F1 7 0 R
+/F2 8 0 R
+/F3 9 0 R
+>>
+endobj
+7 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+8 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+9 0 obj
+<<
+/BaseFont /Helvetica-Oblique
+/Encoding /WinAnsiEncoding
+/Name /F3
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+10 0 obj
+<<
+/Length 4454
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+.105882 .141176 .215686 rg
+n 0 450 960 90 re f*
+1 .823529 .117647 rg
+n 0 446 960 4 re f*
+1 1 1 rg
+BT /F2 30 Tf 36 TL ET
+BT 1 0 0 1 40 482 Tm (A solu\347\343o: RAG com HuggingFace) Tj T* ET
+.356863 .396078 .466667 rg
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 40 18 Tm (Atividade de Laborat\363rio #10 - HuggingFace | RAG | Autores: Nattan Lopes Antoniacci, Lucas Aguiar da Silva, Felipe Castillo) Tj T* ET
+BT 1 0 0 1 904.71 18 Tm (2/3) Tj T* ET
+.121569 .141176 .188235 rg
+BT /F1 16 Tf 19.2 TL ET
+BT 1 0 0 1 40 415 Tm (Retrieval Augmented Generation: buscar os trechos relevantes e entreg\341-los ao LLM como contexto.) Tj T* ET
+.105882 .141176 .215686 rg
+n
+50 290 m
+180 290 l
+185.528 290 190 294.472 190 300 c
+190 360 l
+190 365.528 185.528 370 180 370 c
+50 370 l
+44.472 370 40 365.528 40 360 c
+40 300 l
+40 294.472 44.472 290 50 290 c
+h
+f*
+1 1 1 rg
+BT /F2 17 Tf 20.4 TL ET
+BT 1 0 0 1 78.161 338 Tm (Pergunta) Tj T* ET
+BT /F1 12 Tf 14.4 TL ET
+BT 1 0 0 1 86.986 316 Tm (do usu\341rio) Tj T* ET
+.356863 .396078 .466667 rg
+n 194 340 m 218 330 l 194 320 l h
+f*
+1 .823529 .117647 rg
+n
+232 290 m
+362 290 l
+367.528 290 372 294.472 372 300 c
+372 360 l
+372 365.528 367.528 370 362 370 c
+232 370 l
+226.472 370 222 365.528 222 360 c
+222 300 l
+222 294.472 226.472 290 232 290 c
+h
+f*
+.105882 .141176 .215686 rg
+BT /F2 17 Tf 20.4 TL ET
+BT 1 0 0 1 250.7175 338 Tm (Embedding) Tj T* ET
+BT /F1 12 Tf 14.4 TL ET
+BT 1 0 0 1 257.652 316 Tm (texto vira vetor) Tj T* ET
+.356863 .396078 .466667 rg
+n 376 340 m 400 330 l 376 320 l h
+f*
+.105882 .141176 .215686 rg
+n
+414 290 m
+544 290 l
+549.528 290 554 294.472 554 300 c
+554 360 l
+554 365.528 549.528 370 544 370 c
+414 370 l
+408.472 370 404 365.528 404 360 c
+404 300 l
+404 294.472 408.472 290 414 290 c
+h
+f*
+1 1 1 rg
+BT /F2 17 Tf 20.4 TL ET
+BT 1 0 0 1 430.3545 338 Tm (Busca top-k) Tj T* ET
+BT /F1 12 Tf 14.4 TL ET
+BT 1 0 0 1 414.644 316 Tm (similaridade de cosseno) Tj T* ET
+.356863 .396078 .466667 rg
+n 558 340 m 582 330 l 558 320 l h
+f*
+.105882 .141176 .215686 rg
+n
+596 290 m
+726 290 l
+731.528 290 736 294.472 736 300 c
+736 360 l
+736 365.528 731.528 370 726 370 c
+596 370 l
+590.472 370 586 365.528 586 360 c
+586 300 l
+586 294.472 590.472 290 596 290 c
+h
+f*
+1 1 1 rg
+BT /F2 17 Tf 20.4 TL ET
+BT 1 0 0 1 631.25 338 Tm (Prompt) Tj T* ET
+BT /F1 12 Tf 14.4 TL ET
+BT 1 0 0 1 607.798 316 Tm (pergunta + contexto) Tj T* ET
+.356863 .396078 .466667 rg
+n 740 340 m 764 330 l 740 320 l h
+f*
+1 .823529 .117647 rg
+n
+778 290 m
+908 290 l
+913.528 290 918 294.472 918 300 c
+918 360 l
+918 365.528 913.528 370 908 370 c
+778 370 l
+772.472 370 768 365.528 768 360 c
+768 300 l
+768 294.472 772.472 290 778 290 c
+h
+f*
+.105882 .141176 .215686 rg
+BT /F2 17 Tf 20.4 TL ET
+BT 1 0 0 1 825.5325 338 Tm (LLM) Tj T* ET
+BT /F1 12 Tf 14.4 TL ET
+BT 1 0 0 1 801.312 316 Tm (gera a resposta) Tj T* ET
+.952941 .960784 .976471 rg
+n
+48 120 m
+462 120 l
+466.4224 120 470 123.5776 470 128 c
+470 242 l
+470 246.4224 466.4224 250 462 250 c
+48 250 l
+43.5776 250 40 246.4224 40 242 c
+40 128 l
+40 123.5776 43.5776 120 48 120 c
+h
+f*
+.105882 .141176 .215686 rg
+n 40 120 6 130 re f*
+BT /F2 16 Tf 19.2 TL ET
+.105882 .141176 .215686 rg
+BT 1 0 0 1 60 222 Tm (Modelos do HuggingFace) Tj T* ET
+.121569 .141176 .188235 rg
+BT /F1 13 Tf 15.6 TL ET
+BT 1 0 0 1 60 198 Tm (Biblioteca transformers: AutoModel \(embeddings,) Tj T* ET
+BT 1 0 0 1 60 181.1 Tm (paraphrase-multilingual-MiniLM-L12-v2\) e pipeline\(\) \(gerador,) Tj T* ET
+BT 1 0 0 1 60 164.2 Tm (Qwen2.5-1.5B-Instruct\). Base de conhecimento: Dataset da) Tj T* ET
+BT 1 0 0 1 60 147.3 Tm (biblioteca datasets.) Tj T* ET
+.952941 .960784 .976471 rg
+n
+498 120 m
+912 120 l
+916.4224 120 920 123.5776 920 128 c
+920 242 l
+920 246.4224 916.4224 250 912 250 c
+498 250 l
+493.5776 250 490 246.4224 490 242 c
+490 128 l
+490 123.5776 493.5776 120 498 120 c
+h
+f*
+.105882 .141176 .215686 rg
+n 490 120 6 130 re f*
+BT /F2 16 Tf 19.2 TL ET
+.105882 .141176 .215686 rg
+BT 1 0 0 1 510 222 Tm (Decis\365es de projeto) Tj T* ET
+.121569 .141176 .188235 rg
+BT /F1 13 Tf 15.6 TL ET
+BT 1 0 0 1 510 198 Tm (Base de 13 documentos sobre IA, chunking com sobreposi\347\343o,) Tj T* ET
+BT 1 0 0 1 510 181.1 Tm (busca por cosseno com limiar m\355nimo de relev\342ncia e prompt que) Tj T* ET
+BT 1 0 0 1 510 164.2 Tm (manda responder s\363 com o contexto.) Tj T* ET
+.356863 .396078 .466667 rg
+BT /F3 13 Tf 15.6 TL ET
+BT 1 0 0 1 40 82 Tm (C\363digo execut\341vel: notebook rag_huggingface.ipynb \(Google Colab, CPU ou GPU T4\).) Tj T* ET
+ 
+
+endstream
+endobj
+11 0 obj
+<<
+/Contents 10 0 R
+/MediaBox [ 0 0 960 540 ]
+/Resources <<
+/Font 6 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+12 0 obj
+<<
+/Length 3305
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+.105882 .141176 .215686 rg
+n 0 450 960 90 re f*
+1 .823529 .117647 rg
+n 0 446 960 4 re f*
+1 1 1 rg
+BT /F2 30 Tf 36 TL ET
+BT 1 0 0 1 40 482 Tm (Demonstra\347\343o e aprendizados) Tj T* ET
+.356863 .396078 .466667 rg
+BT /F1 11 Tf 13.2 TL ET
+BT 1 0 0 1 40 18 Tm (Atividade de Laborat\363rio #10 - HuggingFace | RAG | Autores: Nattan Lopes Antoniacci, Lucas Aguiar da Silva, Felipe Castillo) Tj T* ET
+BT 1 0 0 1 904.71 18 Tm (3/3) Tj T* ET
+.121569 .141176 .188235 rg
+BT /F2 17 Tf 20.4 TL ET
+BT 1 0 0 1 40 415 Tm (Pergunta: "Para que serve o FAISS?") Tj T* ET
+.952941 .960784 .976471 rg
+n
+48 250 m
+462 250 l
+466.4224 250 470 253.5776 470 258 c
+470 372 l
+470 376.4224 466.4224 380 462 380 c
+48 380 l
+43.5776 380 40 376.4224 40 372 c
+40 258 l
+40 253.5776 43.5776 250 48 250 c
+h
+f*
+.752941 .223529 .168627 rg
+n 40 250 6 130 re f*
+BT /F2 16 Tf 19.2 TL ET
+.752941 .223529 .168627 rg
+BT 1 0 0 1 60 352 Tm (Sem RAG) Tj T* ET
+.121569 .141176 .188235 rg
+BT /F1 13 Tf 15.6 TL ET
+BT 1 0 0 1 60 328 Tm (O modelo responde s\363 com o que lembra do treino: pode errar ou) Tj T* ET
+BT 1 0 0 1 60 311.1 Tm (inventar, e n\343o cita fonte.) Tj T* ET
+.952941 .960784 .976471 rg
+n
+498 250 m
+912 250 l
+916.4224 250 920 253.5776 920 258 c
+920 372 l
+920 376.4224 916.4224 380 912 380 c
+498 380 l
+493.5776 380 490 376.4224 490 372 c
+490 258 l
+490 253.5776 493.5776 250 498 250 c
+h
+f*
+.117647 .556863 .352941 rg
+n 490 250 6 130 re f*
+BT /F2 16 Tf 19.2 TL ET
+.117647 .556863 .352941 rg
+BT 1 0 0 1 510 352 Tm (Com RAG) Tj T* ET
+.121569 .141176 .188235 rg
+BT /F1 13 Tf 15.6 TL ET
+BT 1 0 0 1 510 328 Tm (Recupera o trecho "FAISS" e explica que \351 uma biblioteca da Meta) Tj T* ET
+BT 1 0 0 1 510 311.1 Tm (para busca r\341pida de vetores, citando a fonte.) Tj T* ET
+.356863 .396078 .466667 rg
+BT /F3 11 Tf 13.2 TL ET
+BT 1 0 0 1 40 232 Tm (\(Comportamento esperado; substitua pelas sa\355das reais do notebook ao execut\341-lo.\)) Tj T* ET
+.105882 .141176 .215686 rg
+n
+50 50 m
+910 50 l
+915.528 50 920 54.472 920 60 c
+920 200 l
+920 205.528 915.528 210 910 210 c
+50 210 l
+44.472 210 40 205.528 40 200 c
+40 60 l
+40 54.472 44.472 50 50 50 c
+h
+f*
+1 .823529 .117647 rg
+BT /F2 15 Tf 18 TL ET
+BT 1 0 0 1 64 182 Tm (APRENDIZADOS E PR\323XIMOS PASSOS) Tj T* ET
+1 .823529 .117647 rg
+n
+73 158 m
+73 159.6569 71.65685 161 70 161 c
+68.34315 161 67 159.6569 67 158 c
+67 156.3431 68.34315 155 70 155 c
+71.65685 155 73 156.3431 73 158 c
+f*
+1 1 1 rg
+BT /F1 14 Tf 16.8 TL ET
+BT 1 0 0 1 84 154 Tm (A qualidade depende da recupera\347\343o \(embeddings e chunking\) e do tamanho do LLM.) Tj T* ET
+1 .823529 .117647 rg
+n
+73 131.8 m
+73 133.4569 71.65685 134.8 70 134.8 c
+68.34315 134.8 67 133.4569 67 131.8 c
+67 130.1431 68.34315 128.8 70 128.8 c
+71.65685 128.8 73 130.1431 73 131.8 c
+f*
+1 1 1 rg
+BT /F1 14 Tf 16.8 TL ET
+BT 1 0 0 1 84 127.8 Tm (Limiar de similaridade e prompt restritivo: perguntas fora da base \(ex.: Copa de 2014\) recebem "n\343o encontrei".) Tj T* ET
+1 .823529 .117647 rg
+n
+73 105.6 m
+73 107.2569 71.65685 108.6 70 108.6 c
+68.34315 108.6 67 107.2569 67 105.6 c
+67 103.9431 68.34315 102.6 70 102.6 c
+71.65685 102.6 73 103.9431 73 105.6 c
+f*
+1 1 1 rg
+BT /F1 14 Tf 16.8 TL ET
+BT 1 0 0 1 84 101.6 Tm (Pr\363ximos passos: FAISS/ChromaDB, reranker e avalia\347\343o com perguntas de refer\352ncia.) Tj T* ET
+ 
+
+endstream
+endobj
+13 0 obj
+<<
+/Contents 12 0 R
+/MediaBox [ 0 0 960 540 ]
+/Resources <<
+/Font 6 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+xref
+0 14
+0000000000 65535 f 
+0000000015 00000 n 
+0000000054 00000 n 
+0000000127 00000 n 
+0000000176 00000 n 
+0000003380 00000 n 
+0000003569 00000 n 
+0000003620 00000 n 
+0000003727 00000 n 
+0000003839 00000 n 
+0000003954 00000 n 
+0000008461 00000 n 
+0000008652 00000 n 
+0000012010 00000 n 
+trailer
+<<
+/Size 14
+/Root 3 0 R
+/Info 1 0 R
+>>
+startxref
+12201
+%%EOF
